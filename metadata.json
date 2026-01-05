@@ -1,0 +1,7 @@
+{
+  "name": "Copy of VogueAI Prompt Maker",
+  "description": "A high-end fashion AI tool that identifies clothing from images with its location based background, generates detailed prompts with identity-lock features, and creates professional product thumbnails in luxury showroom settings.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
